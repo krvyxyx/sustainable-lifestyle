@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Climate Changes: So Must We</title>
+  <style>
+    :root{
+      --green:#2f855a;
+      --dark:#1a202c;
+      --light:#f7fafc;
+      --accent:#68d391;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height:1.6;
+      color:var(--dark);
+      background:var(--light);
+    }
+    header{
+      min-height:100vh;
+      background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)), url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+      background-size:cover;
+      background-position:center;
+      color:white;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:2rem;
+    }
+    header h1{font-size:3rem;margin-bottom:.5rem}
+    header p{max-width:700px;font-size:1.1rem}
+    nav{
+      position:sticky;
+      top:0;
+      background:white;
+      box-shadow:0 2px 8px rgba(0,0,0,.1);
+      z-index:10;
+    }
+    nav ul{
+      display:flex;
+      flex-wrap:wrap;
+      list-style:none;
+      margin:0;
+      padding:.5rem 1rem;
+      justify-content:center;
+    }
+    nav li{margin:.3rem .7rem}
+    nav a{
+      text-decoration:none;
+      color:var(--dark);
+      font-weight:600;
+    }
+    nav a:hover{color:var(--green)}
+    section{
+      padding:4rem 1.5rem;
+      max-width:1100px;
+      margin:auto;
+    }
+    section h2{
+      color:var(--green);
+      margin-bottom:1rem;
+      font-size:2rem;
+    }
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:1.5rem;
+      margin-top:2rem;
+    }
+    .card{
+      background:white;
+      padding:1.5rem;
+      border-radius:12px;
+      box-shadow:0 6px 20px rgba(0,0,0,.08);
+      transition:transform .3s;
+    }
+    .card:hover{transform:translateY(-6px)}
+    .highlight{
+      background:linear-gradient(135deg,var(--green),var(--accent));
+      color:white;
+      border-radius:16px;
+      padding:3rem 2rem;
+      margin:3rem 0;
+    }
+    .cta{
+      text-align:center;
+      padding:3rem 1.5rem;
+      background:var(--green);
+      color:white;
+    }
+    .cta button{
+      background:white;
+      color:var(--green);
+      border:none;
+      padding:.8rem 1.4rem;
+      font-size:1rem;
+      border-radius:30px;
+      cursor:pointer;
+      margin-top:1rem;
+      font-weight:600;
+    }
+    footer{
+      background:#111;
+      color:#ccc;
+      padding:2rem 1.5rem;
+      text-align:center;
+      font-size:.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>The Climate Changes: So Must We</h1>
+  <p>Where the Earth Still Breathes: Hope Learns to Grow Green Again. A digital experience inspired by the sustainability document—transforming knowledge into action.</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#goals">Goals</a></li>
+    <li><a href="#3rs">3Rs</a></li>
+    <li><a href="#energy">Energy</a></li>
+    <li><a href="#food">Food</a></li>
+    <li><a href="#transport">Mobility</a></li>
+    <li><a href="#community">Community</a></li>
+    <li><a href="https://online.fliphtml5.com/pvdgc/THE-CLIMATE-CHANGES/" target="_blank">📘 Digital Book</a></li>
+  </ul>
+</nav>
+
+<section id="about">
+  <h2>Why This Matters</h2>
+  <p>This website is based on the document <strong>“The Climate Changes: So Must We”</strong>, created to guide students, families, and communities toward sustainable living. Climate change is not a distant threat—it is a present reality shaped by everyday human choices.</p>
+</section>
+
+<section id="goals" class="highlight">
+  <h2>Main Goals of a Sustainable Lifestyle</h2>
+  <ul>
+    <li>Reduce carbon emissions and pollution</li>
+    <li>Conserve water, energy, and natural resources</li>
+    <li>Encourage responsible consumption</li>
+    <li>Build harmony between people and nature</li>
+  </ul>
+</section>
+
+<section id="3rs">
+  <h2>The Power of the 3Rs</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Reduce</h3>
+      <p>Avoid single-use plastics, buy only what you need, and choose durable products to lessen waste.</p>
+    </div>
+    <div class="card">
+      <h3>Reuse</h3>
+      <p>Repair, donate, and repurpose items instead of throwing them away.</p>
+    </div>
+    <div class="card">
+      <h3>Recycle</h3>
+      <p>Segregate waste properly and support recycling programs in your community.</p>
+    </div>
+  </div>
+</section>
+
+<section id="energy">
+  <h2>Switch On Sustainability</h2>
+  <p>Energy efficiency is both a personal and national responsibility. Simple actions—turning off unused appliances, using LED bulbs, and unplugging chargers—can significantly lower carbon emissions and electricity bills.</p>
+</section>
+
+<section id="food" class="highlight">
+  <h2>Choices on Your Plate</h2>
+  <p>Food systems contribute greatly to climate change. Eating more plant-based meals, supporting local farmers, avoiding food waste, and growing your own food are powerful steps toward sustainability.</p>
+</section>
+
+<section id="transport">
+  <h2>Eco-Mobility Matters</h2>
+  <p>Walking, biking, carpooling, and using public transport reduce pollution and improve health. Sustainable mobility creates cleaner, safer, and more inclusive cities.</p>
+</section>
+
+<section id="community">
+  <h2>Green Habits, Stronger Communities</h2>
+  <p>When barangays, schools, and families work together—through education, local ordinances, and community challenges—sustainability becomes a shared culture, not just an individual effort.</p>
+</section>
+
+<section class="cta">
+  <h2>Read the Full Digital Book</h2>
+  <p>Explore the complete interactive version of <em>“The Climate Changes: So Must We”</em> through our digital flipbook.</p>
+  <a href="https://online.fliphtml5.com/pvdgc/THE-CLIMATE-CHANGES/" target="_blank" style="display:inline-block;background:white;color:#2f855a;padding:.9rem 1.6rem;border-radius:30px;font-weight:600;text-decoration:none;margin-top:1rem;">Open Digital Book</a>
+</section>
+
+<footer>
+  <p>© 2025 | Inspired by “The Climate Changes: So Must We” | Educational Website</p>
+</footer>
+
+</body>
+</html>
